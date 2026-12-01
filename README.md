@@ -57,7 +57,7 @@ The project is organized into two implemented modelling areas:
 ## System Workflow
 
 ```text
-Synthetic Ride Data
+     Ride Data
         |
         v
 Data Preparation and Feature Engineering
@@ -229,13 +229,6 @@ The sidebar provides four sections:
 3. **Demand & Operations** — explore demand, driver supply, hotspot classification, and cancellation probability.
 4. **Driver Behaviour** — upload a supported image file to view the behaviour category and confidence score.
 
-## Limitations and Future Improvements
-
-- The current project uses synthetic data; validation with representative real-world data is a necessary next step.
-- Predictions depend on the quality and availability of the saved models, encoders, feature lists, and supporting artifacts.
-- Demand and supply forecasting use historical/lag features. The application expects the corresponding `zone_hour_history.pkl` artifact to support those features.
-- Driver-behaviour predictions should be treated as model outputs for demonstration, not as a definitive safety assessment.
-- The current interface is Streamlit.
 
 ---
 
